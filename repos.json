@@ -1,0 +1,8 @@
+{
+    "repos":[
+        {
+            "source":"https://us-south.git.cloud.ibm.com/ajpinto/migrations.git",
+            "target":"https://github.com/ArtP10/clone-test2"
+        }
+    ]
+}
